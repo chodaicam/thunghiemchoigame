@@ -1,0 +1,484 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Util Files">
+      <UniqueIdentifier>{2d98712e-7860-4e76-a39c-e80cf261b364}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Custom">
+      <UniqueIdentifier>{bdb33c96-6cca-4e77-92ca-6cdf36393109}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Custom\MakePreview">
+      <UniqueIdentifier>{9db5b6d6-0255-4bc9-ba2e-543b30995727}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Interface">
+      <UniqueIdentifier>{12d07488-b4d1-4141-b780-f26c7b2bd362}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Interface\ChangeWare">
+      <UniqueIdentifier>{1f858ed7-93d0-454f-9fae-a1b86da0a926}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Interface\JewelBank">
+      <UniqueIdentifier>{3aa30e34-ea6a-4fd0-aded-c30f507d3787}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Interface\ClearInv">
+      <UniqueIdentifier>{ce04dd0f-712b-4037-84bf-acff1e428071}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Custom\QuickAccess">
+      <UniqueIdentifier>{20f0aa61-8002-4ab9-befb-8d63a52e814d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Custom\SmokeEffect">
+      <UniqueIdentifier>{466116c1-3210-485f-aab6-ce6f416862dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Custom\CustomTitleColor">
+      <UniqueIdentifier>{760e81fa-143f-42c8-8c15-cbe11eaa1a0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Custom\EffectS4">
+      <UniqueIdentifier>{65f49d34-a5cb-48c1-b594-6c4f887f8e67}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Custom\AutoCtrl">
+      <UniqueIdentifier>{5d8c8137-693d-4f34-a9d2-75321f020b0a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Custom\AntiLag">
+      <UniqueIdentifier>{29afdbdc-446a-4c67-8b1e-db96327f19d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Interface\CustomLuckyWheel">
+      <UniqueIdentifier>{1dffcb30-e932-4cbc-beae-1b1a892aeeb9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Interface\AccountInfo">
+      <UniqueIdentifier>{4a5a5372-2332-4bd1-9b1c-ac85a1221269}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Interface\RewardDaily">
+      <UniqueIdentifier>{53be766a-27b9-4868-b341-751da4f79deb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Interface\Patente">
+      <UniqueIdentifier>{93518c95-6ffa-4273-ab2d-e08eea2b1f4a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\wsctlc">
+      <UniqueIdentifier>{0d390ad3-fbad-4637-8d12-9892fb9ac47f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Main.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Item.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Protocol.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Protect.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="HackCheck.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Util.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="HealthBar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PacketManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resolution.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Reconnect.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PrintPlayer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Offset.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomItem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CCRC32.H">
+      <Filter>Util Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Map.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Monster.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomMonster.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Shop.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MiniMap.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomJewel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomTooltip.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Font.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TrayMode.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomWing.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ChaosBox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Common.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomMap.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ServerList.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Language.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EventEntryLevel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomEffect.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomFog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Fog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Texture.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Attack.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="OptionsMenu.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemMove.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Effect.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowTime.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PeriodicItem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemToolTip.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomItemBow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomMessage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GoldenArcher.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Notice.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SkillAttackSpeed.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MakePreview.h">
+      <Filter>Source Files\Custom\MakePreview</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface.h">
+      <Filter>Source Files\Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="ChangeWare.h">
+      <Filter>Source Files\Interface\ChangeWare</Filter>
+    </ClInclude>
+    <ClInclude Include="JewelBank.h">
+      <Filter>Source Files\Interface\JewelBank</Filter>
+    </ClInclude>
+    <ClInclude Include="ClearInv.h">
+      <Filter>Source Files\Interface\ClearInv</Filter>
+    </ClInclude>
+    <ClInclude Include="SmokeEffect.h">
+      <Filter>Source Files\Custom\SmokeEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="QuickAccess.h">
+      <Filter>Source Files\Custom\QuickAccess</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomTitleColor.h">
+      <Filter>Source Files\Custom\CustomTitleColor</Filter>
+    </ClInclude>
+    <ClInclude Include="EffectS4.h">
+      <Filter>Source Files\Custom\EffectS4</Filter>
+    </ClInclude>
+    <ClInclude Include="zzzMathLib.h">
+      <Filter>Source Files\Custom\EffectS4</Filter>
+    </ClInclude>
+    <ClInclude Include="AutoCtrl.h">
+      <Filter>Source Files\Custom\AutoCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="AntiLag.h">
+      <Filter>Source Files\Custom\AntiLag</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomLuckyWheel.h">
+      <Filter>Source Files\Interface\CustomLuckyWheel</Filter>
+    </ClInclude>
+    <ClInclude Include="AccountInfo.h">
+      <Filter>Source Files\Interface\AccountInfo</Filter>
+    </ClInclude>
+    <ClInclude Include="RewardDaily.h">
+      <Filter>Source Files\Interface\RewardDaily</Filter>
+    </ClInclude>
+    <ClInclude Include="InterfaceBase.h">
+      <Filter>Source Files\Interface\RewardDaily</Filter>
+    </ClInclude>
+    <ClInclude Include="Patente.h">
+      <Filter>Source Files\Interface\Patente</Filter>
+    </ClInclude>
+    <ClInclude Include="wsctlc.h">
+      <Filter>Source Files\wsctlc</Filter>
+    </ClInclude>
+    <ClInclude Include="VietUnicode.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Item.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HackCheck.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Protocol.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Protect.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Util.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HealthBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PacketManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Resolution.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Reconnect.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PrintPlayer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CCRC32.Cpp">
+      <Filter>Util Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Map.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Monster.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomMonster.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Shop.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MiniMap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomJewel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomTooltip.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Font.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TrayMode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomWing.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ChaosBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Common.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomMap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ServerList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Language.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EventEntryLevel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomEffect.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomFog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Fog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Texture.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Attack.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OptionsMenu.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemMove.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Effect.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowTime.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PeriodicItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemToolTip.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomItemBow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomMessage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GoldenArcher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Notice.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SkillAttackSpeed.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MakePreview.cpp">
+      <Filter>Source Files\Custom\MakePreview</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface.cpp">
+      <Filter>Source Files\Interface</Filter>
+    </ClCompile>
+    <ClCompile Include="ChangeWare.cpp">
+      <Filter>Source Files\Interface\ChangeWare</Filter>
+    </ClCompile>
+    <ClCompile Include="JewelBank.cpp">
+      <Filter>Source Files\Interface\JewelBank</Filter>
+    </ClCompile>
+    <ClCompile Include="ClearInv.cpp">
+      <Filter>Source Files\Interface\ClearInv</Filter>
+    </ClCompile>
+    <ClCompile Include="SmokeEffect.cpp">
+      <Filter>Source Files\Custom\SmokeEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="QuickAccess.cpp">
+      <Filter>Source Files\Custom\QuickAccess</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomTitleColor.cpp">
+      <Filter>Source Files\Custom\CustomTitleColor</Filter>
+    </ClCompile>
+    <ClCompile Include="EffectS4.cpp">
+      <Filter>Source Files\Custom\EffectS4</Filter>
+    </ClCompile>
+    <ClCompile Include="AutoCtrl.cpp">
+      <Filter>Source Files\Custom\AutoCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="AntiLag.cpp">
+      <Filter>Source Files\Custom\AntiLag</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomLuckyWheel.cpp">
+      <Filter>Source Files\Interface\CustomLuckyWheel</Filter>
+    </ClCompile>
+    <ClCompile Include="AccountInfo.cpp">
+      <Filter>Source Files\Interface\AccountInfo</Filter>
+    </ClCompile>
+    <ClCompile Include="RewardDaily.cpp">
+      <Filter>Source Files\Interface\RewardDaily</Filter>
+    </ClCompile>
+    <ClCompile Include="InterfaceBase.cpp">
+      <Filter>Source Files\Interface\RewardDaily</Filter>
+    </ClCompile>
+    <ClCompile Include="Patente.cpp">
+      <Filter>Source Files\Interface\Patente</Filter>
+    </ClCompile>
+    <ClCompile Include="wsctlc.cpp">
+      <Filter>Source Files\wsctlc</Filter>
+    </ClCompile>
+    <ClCompile Include="VietUnicode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Main.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\MuOnline.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+</Project>
